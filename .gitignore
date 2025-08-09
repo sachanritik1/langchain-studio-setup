@@ -1,0 +1,59 @@
+# OS
+.DS_Store
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.cache/
+
+# Environments
+.env
+.env.*
+!.env.example
+.python-version
+env/
+venv/
+.venv/
+ENV/
+
+# Packaging / build
+build/
+dist/
+develop-eggs/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+pip-wheel-metadata/
+pip-log.txt
+
+# Testing
+.pytest_cache/
+.tox/
+.nox/
+coverage.xml
+htmlcov/
+.coverage
+.coverage.*
+
+# Typing / linters
+.mypy_cache/
+.ruff_cache/
+pyrightconfig.json
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editors/IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
