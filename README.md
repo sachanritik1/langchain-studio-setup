@@ -29,7 +29,7 @@ EOF
 ### 3) Start dev server
 
 ```bash
-langgraph dev -c langgraph.json
+langgraph dev
 ```
 
 If successful, it serves the API at http://localhost:2024 and you can open the Studio UI link printed in the console.
